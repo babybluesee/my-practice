@@ -1,4 +1,4 @@
-const CACHE = 'practice-v1';
+const CACHE = 'practice-v3-1797319031';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', e => {
   self.skipWaiting();
